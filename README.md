@@ -2,11 +2,11 @@
 
 Este repositório armazena uma coleção de fluxos de trabalho (workflows) criados na plataforma de automação *low-code* n8n. Cada subpasta contém o JSON de um workflow específico, demonstrando diferentes gatilhos, integrações e lógicas de negócio.
 
-#Workflows
+## Workflows
 
-# 1. Api de Leads (Formulário para Discord e Google Sheets)
+### 1. API de leads (Formulário para Discord e Google Sheets)
 
-* Arquivo: 'FormularioAvisoDIscord.json'
+* Arquivo: [Workflow do formulário](FormularioAvisoDIscord/FormularioAvisoDIscord.json)
 * Propósito: Automatizar o processo de captura de leads de um formulário web.
 * Gatilho: 'Webhook' - Aguarda dados enviados via 'POST'.
 * Fluxo:
@@ -18,7 +18,7 @@ Este repositório armazena uma coleção de fluxos de trabalho (workflows) criad
 
 ### 2. Monitor de Alerta de Preços (Bitcoin)
 
-* Arquivo: 'Monitor de Alerta de Preços.json'
+* Arquivo: [Workflow de monitoramento](MonitorBitcoin/Monitor%20de%20Alerta%20de%20Pre%C3%A7os.json)
 * Propósito: Monitorar o preço de um ativo (Bitcoin) e enviar um alerta caso atinja uma condição específica.
 * Gatilho: 'Schedule Trigger' - Executa o workflow a cada 1 minuto.
 * Fluxo:
