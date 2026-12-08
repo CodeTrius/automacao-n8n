@@ -25,3 +25,9 @@ Este repositório armazena uma coleção de fluxos de trabalho (workflows) criad
     1.  HTTP Request: Faz uma chamada 'GET' à API do CoinGecko ('api.coingecko.com') para obter o preço atual do Bitcoin em BRL.
     2.  If: Verifica se o valor retornado ('$json.bitcoin.brl') é menor que '600000'.
     3.  Discord (Condicional): Se a condição for verdadeira (preço abaixo de R$ 600.000), envia uma mensagem de alerta para um canal do Discord.
+
+## Antes de ativar os workflows
+
+O fluxo de formulário publicado contém um webhook POST sem autenticação configurada. Não o exponha diretamente em produção: configure autenticação ou um intermediário confiável, valide tamanho e campos do payload, aplique limitação de requisições e verifique a autorização antes de gravar dados. O fluxo transmite nome, e-mail e telefone ao Google Sheets e ao Discord; limite o acesso aos destinos, a retenção e a coleta de dados pessoais. Configure credenciais na instância do n8n, nunca no JSON versionado. Para o alerta de Bitcoin, defina uma política de repetição (cooldown ou cruzamento do limiar) para não emitir a mesma notificação a cada execução.
+
+Referência: [auditoria de segurança do n8n](https://docs.n8n.io/hosting/securing/security-audit/). Os fluxos são exemplos e não foram ativados nesta revisão.
